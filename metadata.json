@@ -1,0 +1,5 @@
+{
+  "name": "Detector de Subjuntivo",
+  "description": "Una aplicación para analizar textos en español e identificar instancias del modo subjuntivo (excluyendo usos en condicionales hipotéticas) utilizando la API de Gemini. El usuario introduce un texto y la aplicación resalta las frases en subjuntivo y proporciona una explicación.",
+  "requestFramePermissions": []
+}
